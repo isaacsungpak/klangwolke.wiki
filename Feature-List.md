@@ -15,8 +15,8 @@
 ## Comments
 - Comments will be displayed on each song's page.
 - An authenticated user can add comments to songs.
-- A user can update their review.
-- A user can delete their review.
+- A user can update their comment.
+- A user can delete their comment.
 
 ## Playlists
 - A user can see all of their playlists.
