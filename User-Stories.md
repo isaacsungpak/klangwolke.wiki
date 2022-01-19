@@ -56,7 +56,7 @@ As an authenticated user, I want to see my playlists.
 - Clicking it directs the user to a playlist page, where the user can view their playlists.
 - Clicking a playlist directs the user to a specified playlist page that lists the songs in the playlist, ordered by date/time added.
 
-As an authenticated user, I want to be able to remove items from a playlist.
+As an authenticated user, I want to be able to remove songs from a playlist.
 - A delete button appears on the specified playlist page, next to each song.
 
 ## Search
