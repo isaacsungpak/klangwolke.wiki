@@ -1,0 +1,1 @@
+![Wireframe - Home](https://github.com/isaacsungpak/klangwolke/blob/main/klangwolke/docs/wireframe_draft.png?raw=true)
