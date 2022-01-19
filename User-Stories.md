@@ -2,7 +2,7 @@
 
 ## Login & Sign Up
 
-As an unauthenticated user, I want to be able to register for an account so I can like songs and make playlists.
+As an unauthenticated user, I want to be able to register for an account.
 - In the navbar, a link directs the user to the login page to enter their credentials
 - In the navbar, a link directs the user to the sign up page to sign up for the website if they do not have an account.
 - A demo link on the login page will log the user in as the demo user to experience the site without registering.
@@ -36,8 +36,8 @@ As an authenticated user, I want to leave a comment on a song so that other user
 - A "Post Comment" button appears allowing the user to submit their comment.
 - This feature is not functional if the song's uploader is the current user.
 
-As an authenticated user, I want to edit my comment I left for an item so I can fix errors or update my review when the seller resolves issues.
-- An edit icon appears next to the comment(s) the user left.
+As an authenticated user, I want to edit comment(s) that I left on a given song.
+- An edit icon appears next to the user's comment(s).
 - When the button is clicked, a modal appears with a textarea pre-filled allowing the user to update their comment.
 
 As an authenticated user, I want to delete my comment so that it no longer appears on the song's page.
