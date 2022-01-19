@@ -1,5 +1,5 @@
 [Database Diagram](https://github.com/isaacsungpak/klangwolke/blob/main/klangwolke/docs/database_schema.png?raw=true)
-
+`
 Table users {
   id int [pk, increment]
   username varchar
@@ -49,3 +49,4 @@ Table comments {
   created_at datetime
   updated_at datetime
 }
+`
