@@ -27,7 +27,7 @@ As a user, I want to delete songs that I uploaded to Klangvolke.
 - A "Delete" button appears on the song's page if the authenticated user is the uploader.
 - A confirmation modal appears to confirm the deletion.
 
-## Reviews
+## Comments
 
 As a user, I want to view comments for songs on the website so that I can know how other users feel about it.
 - Comments are displayed under the song's details on the song's page.
