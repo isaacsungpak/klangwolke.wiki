@@ -1,5 +1,3 @@
-# User Stories
-
 ## Login & Sign Up
 
 As an unauthenticated user, I want to be able to register for an account.
